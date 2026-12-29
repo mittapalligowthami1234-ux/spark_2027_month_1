@@ -1,0 +1,187 @@
+## 𝟏𝟓. 𝐐𝐮𝐚𝐥𝐢𝐭𝐲 𝐀𝐬𝐬𝐮𝐫𝐚𝐧𝐜𝐞 𝐌𝐢𝐧𝐝𝐬𝐞𝐭 — Test Every Decision
+A developer should not test only the successful scenario - For a marks classification system, test:
+
+Input | Expected category 
+ 95 | Excellent 
+ 90 | Excellent 
+ 89 | Good 
+ 75 | Good 
+ 74 | Average 
+ 50 | Average 
+ 49 | Needs Improvement 
+ 0 | Needs Improvement 
+
+These are boundary-value tests. They help reveal mistakes at the edges of decision rules
+Also test:
+- Normal inputs
+- Minimum and maximum permitted values
+- Invalid values
+- Missing inputs
+- Values exactly at the threshold
+- Every possible execution branch
+#CODE
+  marks = int(input("Enter your marks: "))
+
+if marks < 0 or marks > 100:
+    print("Invalid Marks")
+
+elif marks >= 90:
+    print("Excellent")
+
+elif marks >= 75:
+    print("Good")
+
+elif marks >= 50:
+    print("Average")
+
+else:
+    print("Needs Improvement")
+      # 𝟏𝟔. 𝐌𝐚𝐣𝐨𝐫 𝐏𝐫𝐚𝐜𝐭𝐢𝐜𝐚𝐥 𝐂𝐡𝐚𝐥𝐥𝐞𝐧𝐠𝐞
+## Build a Placement Eligibility Engine
+
+**𝑺𝒄𝒆𝒏𝒂𝒓𝒊𝒐:** ALGONEX wants a simple screening program that evaluates whether a candidate meets the initial eligibility criteria for a placement drive.
+
+### ʙᴜꜱɪɴᴇꜱꜱ ʀᴇꞯᴜɪʀᴇᴍᴇɴᴛꜱ
+Accept the following inputs:
+1. Candidate CGPA
+2. Attendance percentage
+3. Number of active backlogs
+4. Python skill status
+
+### ᴇʟɪɢɪʙɪʟɪᴛʏ ʀᴜʟᴇꜱ
+
+ Requirement | Condition 
+ CGPA | At least 7.0 
+ Attendance | At least 75% 
+ Backlogs | Must be zero 
+ Python Skills | Must be available 
+
+### 𝑬𝒙𝒑𝒆𝒄𝒕𝒆𝒅 𝑩𝒆𝒉𝒂𝒗𝒊𝒐𝒖𝒓
+- Display `Eligible for Placement Drive` only when every condition is satisfied
+- Display the exact reason for ineligibility
+- Validate the inputs before making the decision
+- Do not stop at a single generic failure message when multiple criteria fail
+
+### Sample Output
+Enter CGPA: 6.5
+Enter Attendance: 82
+Enter Backlogs: 0
+Python Skills Available? yes
+
+Result: Not Eligible
+Reason: CGPA requirement not met.
+
+### 𝑫𝒆𝒗𝒆𝒍𝒐𝒑𝒎𝒆𝒏𝒕 𝑬𝒙𝒑𝒆𝒄𝒕𝒂𝒕𝒊𝒐𝒏𝒔
+- Identify inputs, conditions, decisions and outputs.
+- Write pseudocode before Python code.
+- Draw the decision flow.
+- Implement the logic.
+- Test every condition and boundary.
+- Explain the output.
+#CODE----------
+  cgpa = float(input("Enter CGPA: "))
+attendance = float(input("Enter Attendance: "))
+backlogs = int(input("Enter Backlogs: "))
+python = input("Python Skills Available? ")
+
+if cgpa >= 7:
+    print("CGPA: Satisfied")
+else:
+    print("CGPA requirement not met")
+
+if attendance >= 75:
+    print("Attendance: Satisfied")
+else:
+    print("Attendance requirement not met")
+
+if backlogs == 0:
+    print("Backlogs: Satisfied")
+else:
+    print("Active backlogs are not allowed")
+
+if python.lower() == "yes":
+    print("Python Skills: Satisfied")
+else:
+    print("Python skills are required")
+  # 𝟏𝟕. 𝐇𝐨𝐦𝐞𝐰𝐨𝐫𝐤 — 𝐈𝐧𝐝𝐢𝐯𝐢𝐝𝐮𝐚𝐥 𝐏𝐫𝐨𝐛𝐥𝐞𝐦 𝐒𝐨𝐥𝐯𝐢𝐧𝐠
+**Do not copy solutions from the internet or AI tools. Understand the requirement, design the logic and implement it yourself**
+
+### ℙ𝕣𝕠𝕓𝕝𝕖𝕞 𝟙 — 𝕃𝕒𝕣𝕘𝕖𝕤𝕥 𝕠𝕗 𝕋𝕙𝕣𝕖𝕖 ℕ𝕦𝕞𝕓𝕖𝕣𝕤
+Accept three numbers and identify the largest
+𝑅𝑒𝑞𝑢𝑖𝑟𝑒𝑚𝑒𝑛𝑡𝑠:
+- Handle all three possible largest values.
+- Handle two equal numbers.
+- Handle all three numbers being equal.
+CODE--------
+  a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
+c = int(input("Enter third number: "))
+
+if a >= b and a >= c:
+    print("Largest number:", a)
+elif b >= a and b >= c:
+    print("Largest number:", b)
+else:
+    print("Largest number:", c)
+      ### ℙ𝕣𝕠𝕓𝕝𝕖𝕞 𝟚 — 𝕃𝕖𝕒𝕡 𝕐𝕖𝕒𝕣 ℂ𝕙𝕖𝕔𝕜𝕖𝕣
+Accept a year and determine whether it is a leap year
+Rules:
+- A year divisible by 400 is a leap year.
+- A year divisible by 100 but not 400 is not a leap year.
+- Otherwise, a year divisible by 4 is a leap year.
+
+𝐓𝐞𝐬𝐭: `2024`, `1900`, `2000`, `2025`
+year = int(input("Enter year: "))
+
+if year % 400 == 0:
+    print("Leap Year")
+elif year % 100 == 0:
+    print("Not a Leap Year")
+elif year % 4 == 0:
+    print("Leap Year")
+else:
+    print("Not a Leap Year")
+      ### Problem 3 — Triangle Validity Checker
+Accept three side lengths
+A triangle is valid only if:
+- All three sides are positive
+- The sum of any two sides must be greater than the third side
+
+Display whether the triangle is valid
+CODE--------a = float(input("Enter first side: "))
+b = float(input("Enter second side: "))
+c = float(input("Enter third side: "))
+
+if a > 0 and b > 0 and c > 0:
+    if a + b > c and a + c > b and b + c > a:
+        print("Valid Triangle")
+    else:
+        print("Invalid Triangle")
+else:
+    print("Sides must be positive")
+      ### 𝐏𝐫𝐨𝐛𝐥𝐞𝐦 𝟒 — 𝐆𝐫𝐚𝐝𝐞 𝐂𝐚𝐥𝐜𝐮𝐥𝐚𝐭𝐨𝐫
+Accept marks and calculate a grade
+Use the following rules:
+ Marks | Grade 
+ 90–100 | A 
+ 75–89 | B 
+ 50–74 | C 
+ 0–49 | F 
+
+𝑹𝒆𝒒𝒖𝒊𝒓𝒆𝒎𝒆𝒏𝒕𝒔:
+- Reject marks below 0 or above 100.
+- Handle exact boundary values.
+- Use `if-elif-else`.
+CODE-----------
+  marks = int(input("Enter marks: "))
+
+if marks < 0 or marks > 100:
+    print("Invalid Marks")
+elif marks >= 90:
+    print("Grade A")
+elif marks >= 75:
+    print("Grade B")
+elif marks >= 50:
+    print("Grade C")
+else:
+    print("Grade F")
