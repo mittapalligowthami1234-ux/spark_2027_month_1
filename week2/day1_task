@@ -1,0 +1,23 @@
+# input value for v
+''' value should be >0 else "Not eligible"
+v<1000 -> "oooooo"
+v>2000 and v<= 2800 -> "ggggggg"
+v == 30000 or location = "Marathahalli -> "pppppp"
+v>5000 and v<=10000 -> "uuuuu"
+else -> "Not in range" '''
+
+v = int(input("Enter the value"))
+location = input("Enter your vuru")
+if v>0:
+    if v<1000:
+        print("oooooo")
+    elif v>2000 and v<= 2800:
+        print("ggggggg")
+    elif v == 30000 or location == "Marathahalli":
+        print("pppppp")
+    elif v>5000 and v<=10000:
+        print("uuuuu")
+    else:
+        print("Not in range")
+else:
+    print("Not eligible")
