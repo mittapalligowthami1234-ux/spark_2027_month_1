@@ -1,0 +1,180 @@
+#Range with for loops
+for i in range(5):
+    print(i)
+  #output=0
+1
+2
+3
+4
+  #start and stop ranges
+for i in range(2,10,2):
+    print(i)
+2
+4
+6
+8
+for i in range(10,2,-2):
+    print(i)
+10
+8
+6
+4
+for i in range(10,5,-2):
+    print(i)
+10
+8
+6
+#while loop
+name=(input("enter your name:"))
+while name=="Gowthami":
+    print(name)
+    break
+else:
+    print("naveen")
+# Gowthami 
+number=3
+while number <=10:
+    print(number)
+    number+=2
+3
+5
+7
+9
+number=3
+while number <=10:
+    print(number)
+    number+=2
+    break
+##output=3
+correct_otp = "1234"
+attempts = 0
+max_attempts = 3
+while attempts < max_attempts:
+    entered_otp = input("Enter the OTP: ")
+    if entered_otp == correct_otp:
+        print("OTP verified successfully!")
+        break
+    attempts += 1
+else:
+    print("incorrect OTP. Please try again.")
+print("Maximum attempts reached. OTP verification failed.")
+#output=OTP verified successfully!
+Maximum attempts reached. OTP verification failed.  
+#when <than condition then it will increment
+g=10
+while g<17:
+    print("you are beautiful gowthami")
+    g+=3
+  #output=you are beautiful gowthami
+you are beautiful gowthami
+you are beautiful gowthami
+#break
+for i in range(1,11):
+    if i==3:
+        break
+    print(i)
+1
+2
+#continue
+for i in range(1,15):
+    if i==9:
+        continue
+    print(i)
+1
+2
+3
+4
+5
+6
+7
+8
+10
+11
+12
+13
+14
+  #pass
+for i in range(1,6):
+    pass
+
+total = 0
+food = 0
+travel = 0
+shopping = 0
+
+budget = float(input("Enter your monthly budget: "))
+
+entry = input("Enter expense amount or type done: ")
+
+while entry.lower() != "done":
+    try:
+        amount = float(entry)
+
+        if amount < 0:
+            print("Expense cannot be negative")
+
+        else:
+            category = input("Enter category (food/travel/shopping): ")
+            category = category.strip().lower()
+
+            print("Entered category:", repr(category))
+
+            if category == "food":
+                food += amount
+                total += amount
+
+            elif category == "travel":
+                travel += amount
+                total += amount
+
+            elif category == "shopping":
+                shopping += amount
+                total += amount
+
+            else:
+                print("Invalid category")
+
+            if category == "food" or category == "travel" or category == "shopping":
+                if total > budget:
+                    print("Warning: Budget exceeded!")
+
+                elif total == budget:
+                    print("Your budget is fully used")
+
+                else:
+                    print("Remaining budget:", budget - total)
+
+    except ValueError:
+        print("Enter a valid number or type done")
+
+    entry = input("Enter next expense or type done: ")
+
+print("\n----- FINAL EXPENSE REPORT -----")
+print("Monthly budget:", budget)
+print("Food expenses:", food)
+print("Travel expenses:", travel)
+print("Shopping expenses:", shopping)
+print("Total expenses:", total)
+
+if total > budget:
+    print("Budget exceeded by:", total - budget)
+else:
+    print("Remaining budget:", budget - total)
+#output=Entered category: 'food'
+Remaining budget: 4000.0
+Entered category: 'travel'
+Remaining budget: 3700.0
+Entered category: 'shopping'
+Remaining budget: 3500.0
+Entered category: 'food'
+Remaining budget: 3350.0
+Entered category: 'done'
+Invalid category
+
+----- FINAL EXPENSE REPORT -----
+Monthly budget: 5000.0
+Food expenses: 1150.0
+Travel expenses: 300.0
+Shopping expenses: 200.0
+Total expenses: 1650.0
+Remaining budget: 3350.0  
