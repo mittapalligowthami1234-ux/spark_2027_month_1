@@ -1,0 +1,162 @@
+#RIGHT TRIANGLE and pyramid
+for row in range(1,6):
+    for col in range(row):
+        print("*", end= "")
+    print()
+#OUTPUT
+*
+**
+***
+****
+*****
+#inverted right triangle
+rows=int(input("enter no.of rows"))
+for rows in range(5,0,-1):
+    for col in range(rows):
+        print("*", end="")
+    print()
+#OUTPUT
+*****
+****
+***
+**
+*
+#number triangle
+for row in range(1,6):
+    for col in range(1,row+1):
+        print(col,end="")
+    print()
+OUTPUT
+1
+12
+123
+1234
+12345
+#floyds triangle
+value=1
+for row in range(1,6):
+    for col in range(row):
+        print(value,end="")
+        value+=1
+    print()
+1
+23
+456
+78910
+1112131415
+#repeated number triangle
+for row in range(1,6):
+    for col in range(row):
+        print(row,end="")
+    print()
+OUTPUT
+1
+22
+333
+4444
+55555
+#inverted number triangle
+for row in range(5,0,-1):
+    for col in range(1,row+1):
+        print(col,end="")
+    print()
+OUTPUT
+12345
+1234
+123
+12
+1
+### Question 1
+for i in range(1, 5):
+    print(i)
+OUTPUT
+1
+2
+3
+4
+### Question 2
+for i in range(5):
+    if i == 2:
+        continue
+    print(i)
+0
+1
+3
+4
+## Question 3
+for i in range(1, 6):
+    if i == 4:
+        break
+    print(i)
+else:
+    print("Completed")
+# Will `Completed` print?
+# No, because the loop is terminated by the `break` statement before it can reach the `else` block.
+OUTPUT
+1
+2
+3
+### Question 4
+number = 1
+while number < 4:
+    print(number)
+    number += 1
+
+# What is the last value printed?
+# The last value printed is 3.
+OUTPUT
+1
+2
+3
+### Question 5
+for i in range(1, 4):
+    for j in range(1, 3):
+        print(i, j)
+#How many total print operations occur?
+# There are 6 total print operations.
+OUTPUT
+### Question 5
+for i in range(1, 4):
+    for j in range(1, 3):
+        print(i, j)
+#How many total print operations occur?
+# There are 6 total print operations.
+OUTPUT
+### Question 5
+for i in range(1, 4):
+    for j in range(1, 3):
+        print(i, j)
+#How many total print operations occur?
+# There are 6 total print operations.
+OUTPUT
+1 1
+1 2
+2 1
+2 2
+3 1
+3 2
+### Question 6 — Debugging
+count = 1
+while count <= 5:
+    print(count)
+
+#Identify the bug and explain why the loop does not terminate.
+#because we are not define any condition like increment and decrement
+### Question 7 — Logic Challenge
+#What is the difference between `break` and `continue`?
+# `break` terminates the  totalloop , while `continue` skips the rest of the current iteration and moves to the next iteration.
+### Question 8 — Product Thinking
+#An application must process 1,000 records but skip invalid records.
+#Which loop control statement could help skip the current invalid record?
+#answer is continue because it skips the current iteration and continue next iteration  
+
+
+  
+
+ 
+
+  
+  
+  
+  
+  
